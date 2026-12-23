@@ -1,0 +1,24 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: GreenGuard.PcbDoc   5/18/2026  3:05:35 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : GreenGuard.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.2mm (8mil)                                              Round             12        PTH        15.57mm (0.61inch)
+T2      0.3mm (12mil)                                             Round             50        PTH        343.73mm (13.53inch)
+T3      0.5mm (20mil)                                             Round             6         PTH        91.44mm (3.60inch)
+T4      0.9mm (35mil)                                             Round             20        PTH        99.88mm (3.93inch)
+T5      1mm (39mil)                                               Round             14        PTH        197.64mm (7.78inch)
+T6      1.016mm (40mil)                                           Round             12        PTH        54.67mm (2.15inch)
+T7      1.02mm (40mil)                                            Round             13        PTH        199.18mm (7.84inch)
+T8      1.143mm (45mil)                                           Round             3         PTH        5.08mm (0.20inch)
+T9      3.2mm (126mil)                                            Round             4         PTH        210.31mm (8.28inch)
+T10     4.55mm (179mil)                                           Round             4         PTH        25.23mm (0.99inch)
+T11     3.302mm (130mil)                                          Round             2         NPTH       15.24mm (0.60inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              140
+
+Total Processing Time (hh:mm:ss) : 00:00:00
