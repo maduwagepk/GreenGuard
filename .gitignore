@@ -1,0 +1,10 @@
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+~$*
+History/
+__Previews/
+tree_log.txt
