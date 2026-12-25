@@ -66,13 +66,13 @@ The schematic and PCB were designed in Altium Designer, following JLCPCB manufac
 │   └── bom/           Bills of materials and costs
 ├── mechanical/        Enclosure STEP models
 ├── docs/
-│   ├── report/        Final project report
-│   ├── proposal/      Project proposals
-│   ├── presentations/ Pitch, progress and final slides
-│   ├── planning/      Idea analysis, existing solutions, sketches
-│   ├── testing/       Test results
-│   └── media/         Photos, videos and logos
-└── Research/          Reference papers and risk assessment material
+    ├── report/        Final project report
+    ├── proposal/      Project proposals
+    ├── presentations/ Pitch, progress and final slides
+    ├── planning/      Idea analysis, existing solutions, sketches
+    ├── testing/       Test results
+    └── media/         Photos, videos and logos
+
 ```
 
 The full design is described in the [final report](docs/report/Perceptrons_Final_Report.pdf).
